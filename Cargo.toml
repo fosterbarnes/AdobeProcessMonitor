@@ -5,7 +5,7 @@ edition = "2021"
 build = "build.rs"
 
 [dependencies]
-winapi = { version = "0.3", features = ["psapi", "handleapi", "processthreadsapi", "winnt", "winuser"] }
+winapi = { version = "0.3", features = ["handleapi", "ntdef", "processthreadsapi", "synchapi", "tlhelp32", "winbase", "windef", "winnt", "winuser"] }
 systray = "0.4"
 
 [build-dependencies]
