@@ -13,3 +13,10 @@
 /SCRIPTS.md
 /THEMING.md
 /DEPENDENCIES.md
+
+# Next commit message, release notes and private build routing
+/commit.md
+/release.md
+/scripts/releaseState.json
+/scripts/releaseState.json.tmp
+/scripts/remoteHelper.ps1
